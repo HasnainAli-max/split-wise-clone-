@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
+import { useRouter } from "next/router";
 
 export default function Navbar({ onToggleSidebar }) {
   const [theme, setTheme] = useState("system");
   const isDark = theme === "dark";
+  const router = useRouter();
 
   useEffect(() => {
     const stored = typeof window !== "undefined" ? localStorage.getItem("theme") : null;
@@ -30,6 +32,8 @@ export default function Navbar({ onToggleSidebar }) {
   const toggleTheme = () => {
     setTheme((prev) => (prev === "dark" ? "light" : "dark"));
   };
+
+  // Sign out moved to Sidebar
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 h-14 bg-white border-b border-gray-200 dark:bg-gray-900 dark:border-gray-800">
@@ -71,9 +75,7 @@ export default function Navbar({ onToggleSidebar }) {
 
         {/* Right side actions */}
         <div className="flex items-center gap-2">
-          <button className="hidden sm:inline-flex items-center px-3 py-2 text-sm rounded-lg border border-gray-200 hover:bg-gray-50 text-gray-700 dark:text-gray-200 dark:border-gray-700 dark:hover:bg-gray-800">
-            New
-          </button>
+          
 
           {/* Theme toggle */}
           <button

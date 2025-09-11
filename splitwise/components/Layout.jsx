@@ -17,7 +17,7 @@ export default function Layout({ children }) {
         />
 
         {/* Sidebar: mobile slides in; desktop collapsed by default, expands on hover */}
-        <aside className={`peer group fixed z-40 top-14 left-0 h-[calc(100vh-3.5rem)] overflow-hidden bg-white border-r border-gray-200 transition-[width,transform] duration-200 ease-in-out will-change-[width,transform] dark:bg-gray-900 dark:border-gray-800
+        <aside className={`peer group/aside fixed z-40 top-14 left-0 h-[calc(100vh-3.5rem)] overflow-hidden bg-white border-r border-gray-200 transition-[width,transform] duration-200 ease-in-out will-change-[width,transform] dark:bg-gray-900 dark:border-gray-800
           w-64 sm:w-72 md:w-80 -translate-x-full ${mobileSidebarOpen ? "translate-x-0" : "-translate-x-full"} lg:translate-x-0 lg:w-16 lg:hover:w-72`}>
           <Sidebar />
         </aside>
