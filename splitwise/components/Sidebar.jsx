@@ -3,7 +3,7 @@ import { useRouter } from "next/router";
 import { supabase } from "@/lib/supabaseClient";
 
 const nav = [
-    { href: "/", label: "Dashboard", icon: UsersIcon },
+  { href: "/dashboard", label: "Dashboard", icon: UsersIcon },
   { href: "/friends", label: "Friends", icon: UsersIcon },
   { href: "/groups", label: "Groups", icon: LayersIcon },
   { href: "/activities", label: "Activities", icon: ClockIcon },

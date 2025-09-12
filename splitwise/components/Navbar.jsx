@@ -17,6 +17,8 @@ export default function Navbar({ onToggleSidebar }) {
     setTheme(prefersDark ? "dark" : "light");
   }, []);
 
+  // Removed Supabase storage/avatar logic
+
   useEffect(() => {
     if (typeof document === "undefined") return;
     const root = document.documentElement;
